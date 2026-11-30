@@ -74,4 +74,7 @@ timer timer_inst(
 assign led[8:3] = stopwatch_cnt;
 assign led[15:10] = timer_cnt;
 
+// Bonus Point: Timer Done LED
+    assign led[0] = mode && (timer_cnt == 6'd0);
+
 endmodule
